@@ -1,0 +1,170 @@
+/* Body & background */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  background: #111;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  animation: slideIn 1.5s ease forwards;
+}
+
+.hero-tagline {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  animation: fadeInText 2s ease forwards;
+}
+
+.hero-images {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-img {
+  width: 150px;
+  margin: 10px;
+  border-radius: 15px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.hero-img:hover {
+  transform: scale(1.15) rotate(-3deg);
+  box-shadow: 0 0 30px rgba(255,255,255,0.7);
+}
+
+/* Container layout */
+.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+/* Boxes */
+.box {
+  background: #222;
+  padding: 20px;
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  margin: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0; /* fade-in */
+}
+
+.box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255,255,255,0.4);
+}
+
+/* Inputs */
+input {
+  display: block;
+  width: 90%;
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Buttons */
+button {
+  display: block;
+  padding: 10px 20px;
+  background: #ff4b2b;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  margin: 10px auto;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ff416c;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255,65,108,0.7);
+}
+
+/* List items */
+li {
+  background: #333;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  list-style: none;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+li:hover {
+  transform: scale(1.02);
+  background: #444;
+}
+
+/* Login */
+#loginBox {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.login-container {
+  background: #222;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.7);
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity:0; transform:translateY(-20px);}
+  to { opacity:1; transform:translateY(0);}
+}
+
+@keyframes slideIn {
+  from { opacity:0; transform:translateX(-50px);}
+  to { opacity:1; transform:translateX(0);}
+}
+
+@keyframes fadeInText {
+  from { opacity:0;}
+  to { opacity:1;}
+}
+
+/* Fade-in for boxes on load */
+.fade-in {
+  animation: fadeInBox 1s forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeInBox {
+  from {opacity:0; transform:translateY(30px);}
+  to {opacity:1; transform:translateY(0);}
+}
