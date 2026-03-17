@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium Employee Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginBox">
+  <div class="login-container">
+    <h2>Employee Portal Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent" style="display:none;">
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>Employee Manager</h2>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <!-- Hero section -->
+  <div class="hero">
+    <h1 class="hero-title">Welcome to Smart Employee System</h1>
+    <p class="hero-tagline">Manage your team efficiently and reduce paperwork</p>
+    <div class="hero-images">
+      <img src="images/img1.jpg" alt="Team" class="hero-img">
+      <img src="images/img2.jpg" alt="Office" class="hero-img">
+      <img src="images/img3.jpg" alt="Attendance" class="hero-img">
+      <img src="images/img4.jpg" alt="Productivity" class="hero-img">
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- Add Employee -->
+    <div class="box fade-in">
+      <h2>Add Employee</h2>
+      <input type="text" id="name" placeholder="Name">
+      <input type="number" id="salary" placeholder="Salary">
+      <select id="attendance">
+  <option value="Present">Present</option>
+  <option value="Absent">Absent</option>
+</select>
+      <input type="text" id="age" placeholder="Age">
+      <input type="text" id="address" placeholder="Address">
+      <input type="email" id="email" placeholder="Email">
+      <button onclick="addEmployee()">Add</button>
+    </div>
+
+    <!-- Employee List -->
+    <div class="box fade-in">
+      <h2>Employee List</h2>
+      <input type="text" id="search" placeholder="Search" onkeyup="searchEmployee()">
+      <ul id="list"></ul>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
